@@ -1,0 +1,13 @@
+{
+  "name": "testnav",
+  "version": "1.0.0",
+  "description": "Chat mockup PWA with expanding text input",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sharp": "^0.34.5"
+  }
+}

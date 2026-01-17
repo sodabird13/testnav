@@ -1,0 +1,16 @@
+[Unit]
+Description=TestNav Chat Mockup PWA
+After=network.target
+
+[Service]
+Type=simple
+User=jleavitt13
+WorkingDirectory=/home/jleavitt13/projects/testnav
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=10
+Environment=NODE_ENV=production
+Environment=PORT=3020
+
+[Install]
+WantedBy=multi-user.target
